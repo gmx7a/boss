@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FitForge Elite: Your all-in-one fitness and diet portal">
+    <title>FitForge Elite - Fitness & Diet Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="logo">FitForge Elite</h2>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#workout">Workout Plans</a></li>
+                <li><a href="#community">Health Community</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section home-section">
+        <div class="video-banner">
+            <iframe width="100%" height="100%" src="https://www.youtube.com/embed/IT94xC35u6k?autoplay=1&mute=1&loop=1&playlist=IT94xC35u6k&controls=0&rel=0" 
+                frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+        <div class="home-content">
+            <h1>Welcome to FitForge Elite</h1>
+			<br><br>
+            <p>Take control of your health with <strong>FitForge Elite</strong>, your all-in-one platform for personalized workout routines, meal plans, and health tracking. Whether you're aiming to lose weight, build muscle, or maintain a balanced lifestyle, we’ve got the perfect plan for you!</p>
+        </div>
+    </section>
+
+    <!-- Workout Plans Section -->
+    <section id="workout" class="section">
+        <div class="container">
+            <h1>Achieve Your Fitness Goals with Our Workout Plans!</h1>
+			<br><br>
+            <p>No matter your fitness level, we’ve got the perfect workout plan to keep you motivated and on track! Whether you're a beginner starting your fitness journey or an advanced athlete looking to push your limits, our structured routines will help you stay fit and strong.</p>
+			<br>
+            <h2>Why Choose Our Workout Plans?</h2>
+		
+		<div class="card-holder">
+            
+			<div class="workout-card">
+                <img src="https://static.wixstatic.com/media/11062b_ef6ae2b52faf4caa807020f0463949b7~mv2_d_6720_4480_s_4_2.jpg/v1/fill/w_702,h_468,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_ef6ae2b52faf4caa807020f0463949b7~mv2_d_6720_4480_s_4_2.jpg" alt="Tailored workout programs icon">
+				<div class="card-body">
+					<h3 class="card-title">Tailored Workout</h3>
+					<p class="card-text">Tailored workout programs for all fitness levels</p>
+				</div>
+			</div>
+			<div class="workout-card">
+					<img src="https://medfitnetwork.org/public/wp-content/uploads/2021/01/image1.jpg" alt="Step-by-step guides icon"></td>
+                    <div class="card-body">
+						<h3 class="card-title">Step-by-step guides</h3>
+						<p class="card-text">Step-by-step exercise guides & video tutorials.</p>
+					</div>
+			</div>
+			<div class="workout-card">
+					<img src="https://trainest.com/wp-content/uploads/2024/02/Navigating-Through-Different-Types-of-Gym-Equipment-3.webp" alt="Strength training icon">
+                    <div class="card-body">
+						<h3 class="card-text">Strength, Cardio and Flexibility</h3>
+						<p class="card-text">Strength, cardio, and flexibility training plans.</p>
+					</div>
+			</div>
+			<div class="workout-card">
+					<img src="https://media.istockphoto.com/id/928088390/photo/human-hand-preparing-workout-plan.jpg?s=612x612&w=0&k=20&c=5XRbw8ZTVRsw6UHxVjwUKFwMyGWqcDhr8io5oVVavgw=" alt="Personalized schedules icon">
+					<div class="card-body">
+						<h3 class="card-text">Personalized Workout</h3>
+						<p class="card-text">Personalized workout schedules to track your progress.</p>
+					</div>
+			</div>
+		</div>
+            <br><h2>Explore Our Workout Categories:</h2>
+            <ul class="workout-list">
+                <li>Beginner-Friendly Workouts – Simple yet effective exercises to build strength and endurance.</li>
+                <li>Muscle-Building Programs – Targeted routines focusing on strength training and muscle growth.</li>
+                <li>Flexibility & Recovery Sessions – Yoga and stretching exercises to improve mobility and prevent injuries.</li>
+                <li>Home & Gym Workouts – Choose from bodyweight-only exercises or full gym routines based on your preference.</li>
+            </ul>
+            <br><h2>Ready to Get Started?</h2>
+            <p>Find the perfect workout plan that fits your goals and lifestyle. Stay consistent, stay motivated, and unlock the best version of yourself!</p>
+        </div>
+    </section>
+
+    <!-- Health Community Section -->
+    <section id="community" class="section community-section">
+        <div class="container">
+            <h1>Welcome to the Health & Community Section</h1>
+            <p>A space where you can connect, share, and grow together with like-minded individuals on your fitness journey! By joining our exclusive fitness community, you'll gain access to personalized health tracking tools, expert tips, and support from fellow members to keep you motivated every step of the way.</p>
+
+            <h2>Become a Member – Sign Up Now!</h2>
+            <form id="registerForm" class="register-form">
+    <div class="form-group">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" required>
+    </div>
+    <div class="form-group">
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" required>
+    </div>
+    
+    <div class="form-group">
+        <label>Gender:</label>
+        <div class="option-group">
+            <label><input type="radio" name="gender" id="male" value="Male" required> Male</label>
+            <label><input type="radio" name="gender" id="female" value="Female"> Female</label>
+        </div>
+    </div>
+    
+    <div class="form-group">
+        <label>Preferred Workout Type:</label>
+        <div class="option-group">
+            <label><input type="checkbox" name="workout" id="strength" value="Strength"> Strength</label>
+            <label><input type="checkbox" name="workout" id="cardio" value="Cardio"> Cardio</label>
+            <label><input type="checkbox" name="workout" id="yoga" value="Yoga"> Yoga</label>
+        </div>
+    </div>
+    
+    <div class="form-group">
+        <label for="goal">Fitness Goal:</label>
+        <select id="goal" required>
+            <option value="">-- Choose your goal --</option>
+            <option value="Weight loss">Weight loss</option>
+            <option value="Muscle Gain">Muscle Gain</option>
+            <option value="General wellness">General wellness</option>
+        </select>
+    </div>
+    
+    <div class="form-buttons">
+	<br>
+        <button type="submit">SIGN UP</button>
+        <button type="reset">RESET</button>
+    </div>
+</form>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Reach out to us anytime, and our friendly team will be happy to provide you with the information or support you need. Your satisfaction is our priority at <strong>FitForge Elite</strong>.</p>
+
+            <div class="map-container">
+				<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d10010.085138415865!2d100.21575269631855!3d5.339612921658353!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x304aeafdf3434a0d%3A0x6b7411546a715459!2sPoliteknik%20Balik%20Pulau!5e0!3m2!1sen!2smy!4v1763404110609!5m2!1sen!2smy" 
+				width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+			</div>
+
+            <div class="contact-info">
+                <h3>Contact Person</h3>
+                <p><strong>Your Name (21DIT24F1141)</strong></p>
+                <p>POLITEKNIK BALIK PULAU PINANG NIRAI, MUKIM E 11000 BALIK PULAU PULAU PINANG</p>
+                <p><a href="tel:+60123456789" aria-label="Call us">+60 12-345 6789</a></p>
+                <p><a href="mailto:yourname@student.politeknik.edu.my" aria-label="Email us">yourname@student.politeknik.edu.my</a></p>
+                <p id="datetime"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Copyright &copy; FitForge Elite. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
